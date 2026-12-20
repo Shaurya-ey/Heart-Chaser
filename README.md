@@ -12,7 +12,7 @@
 
  # 1. Overview
 
-Heart-Chaser is a custom made LED chaser circuit built around a heart-shaped PCB. Instead of using a microcontroller to control the LEDs, the circuit uses a combination of a 555 Timer IC and two CD4017 decade counters to generate sequential lighting patterns.
+Heart-Chaser is a custom made LED chaser circuit built around a heart-shaped PCB, which i built out of fun. Without the use of microcontroller to control the LEDs, the it uses a combination of a 555 Timer IC and two CD4017 decade counters to generate sequential lighting patterns!!
 
 ## Features
 - **NE555 Timer** – Generates clock pulses to control the LED sequencing speed.
