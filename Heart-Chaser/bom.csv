@@ -1,0 +1,14 @@
+﻿Designator,Item,Description,Value,Footprint,Quantity,Total Price (USD),URL
+C1,10nF Capacitor,capacitor,0.01uf,CP_Radial_D5.0mm_P2.00mm,1,0.22,https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/K103K10X7RF53L2/2820426?gclsrc=aw.ds&gad_source=1&gad_campaignid=20498599563&gbraid=0AAAAADrbLljSKlOo7RCIt8Uln672RGrzM&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwLsG_cM5ONoVfi64v4AQtyYZ5gS9MKCavXws8aCz8NbBjkA1_Y_dsQaAofLEALw_wcB
+C2,1µF Capacitor,capacitor,1uf,C_Disc_D7.5mm_W2.5mm_P5.00mm,1,0.12,https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/860010772005/5727001
+"D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20",LED,red LEDs,LED,LED_D3.0mm,20,3.12,https://www.digikey.in/en/products/detail/cree-led/C5SMF-RJF-CT0W0BB1/4793808?s=N4IgjCBcpgTAnBaIDGUBmBDANgZwKYA0IAbgHZQAuATgK5EgD2UA2iLACwAcA7DwKwgAusQAOlKCADKNAJZkA5iAC%2BqoA
+J1,2-pin Connector,power input,Conn_01x02_Socket,PinHeader_1x02_P2.54mm_Vertical,1,0.10,https://www.digikey.in/en/products/detail/te-connectivity-amp-connectors/440054-2/2077939?gclsrc=aw.ds&gad_source=1&gad_campaignid=23715186208&gbraid=0AAAAADrbLlgyBUgInD8KYbkqXOBCIhWAX&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwKWv5LZjapNylMw3U9KdqWHIPQKWx1mjNkdgcAoPKnQGqMiGPjmBCsaAtegEALw_wcB
+R1,1kΩ Resistor,resistor,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,0.10,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/CF14JT1K00/1741314?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IAbgHZQAuATgK4kgD2UA2uAAQDWA8gBYBbfCAC6pAA7UoIAKoUAltV6YAsoWz56tQiAC%2BBoA
+"R2, R3",470Ω Resistors,led resistor,470,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,2,6.04,https://www.digikey.in/en/products/detail/ohmite/OX471KE/823934
+RV1,50kΩ Potentiometer,potentiometer,50k,Potentiometer_Vishay_T93YA_Vertical,1,1.95,https://www.digikey.in/en/products/detail/adafruit-industries-llc/5278/15928619?gclsrc=aw.ds&gad_source=1&gad_campaignid=23301206764&gbraid=0AAAAADrbLlhiaPJT7R5Vq6yLbGjkiJsZ6&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwIJGMXzCbjPPQCmX4XrflXvMohA99dDG3nfvmGpvVHgBY59q_Dh_rQaAqL0EALw_wcB
+U1,NE555P,timer IC,NE555P,DIP-8_W7.62mm,1,0.74,https://www.digikey.in/en/products/detail/texas-instruments/NE555P/277057?s=N4IgTCBcDaIHIFECsKAKIC6BfIA
+"U2, U3",CD4017,decade Counter IC,4017,N16,2,2.78,https://www.digikey.in/en/products/detail/texas-instruments/CD4017BE/67253
+,PCB manufacturing with shipping,,,,,11.60,
+,Subtotal,Parts + PCB,,,,26.77,
+,Shipping,Shipping fee,,,,20.00,
+,TOTAL,,,,,46.77,
